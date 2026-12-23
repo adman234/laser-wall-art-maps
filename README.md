@@ -1,12 +1,23 @@
 # Laser wall art maps
 
-Three laser-engraved wall art maps, each 18 x 24 in. Every version has its own folder.
+Three laser-engraved wall art maps, each 18 x 24 in, plus versions for a bamboo cutting board. Every version has its own folder.
 
 | Project | Newest version | Earlier versions |
 |---|---|---|
 | Tularosa Basin, New Mexico | [v5](tularosa-basin/v5) (painted and engraved) | [v1 to v4](tularosa-basin) |
 | Holliday, Missouri (farm) | [v9](holliday-missouri/v9) | [v1 to v8](holliday-missouri) |
 | Kailua-Kona, Hawaii | [final, no names](kailua-kona/final-no-names) | [final with names](kailua-kona/final), and designs A, B and C in [v1 to v4](kailua-kona) |
+
+## Cutting board versions
+
+Sized for the Mainstays bamboo cutting board, 14 x 19.5 in, with all the art inside the juice groove.
+
+- [Tularosa Basin](tularosa-basin/cutting-board) (painted and engraved)
+- [Holliday, Missouri](holliday-missouri/cutting-board)
+- [Kailua-Kona](kailua-kona/cutting-board)
+- [Fit guide](cutting-board-fit-guide/cutting-board-fit-guide.svg): the board edge, groove and art limit, for checking the fit on paper or cardboard. Do not burn it on the board.
+
+The groove size was estimated from a photo: a 13 mm rim, then a groove about 9 mm wide. The art starts about 26 mm (1 in) from the side edges. Measure the real board before burning.
 
 ## Files
 
