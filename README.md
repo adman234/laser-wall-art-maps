@@ -10,14 +10,27 @@ Three laser-engraved wall art maps, each 18 x 24 in, plus versions for a bamboo 
 
 ## Cutting board versions
 
-Sized for the Mainstays bamboo cutting board, 14 x 19.5 in, with all the art inside the juice groove.
+For the Mainstays bamboo cutting board, 14 x 19.5 in.
 
-- [Tularosa Basin](tularosa-basin/cutting-board) (painted and engraved)
-- [Holliday, Missouri](holliday-missouri/cutting-board)
-- [Kailua-Kona](kailua-kona/cutting-board)
-- [Fit guide](cutting-board-fit-guide/cutting-board-fit-guide.svg): the board edge, groove and art limit, for checking the fit on paper or cardboard. Do not burn it on the board.
+**Newest: v2**, with the border on the flat rim outside the groove and the map inside it.
 
-The groove size was estimated from a photo: a 13 mm rim, then a groove about 9 mm wide. The art starts about 26 mm (1 in) from the side edges. Measure the real board before burning.
+- [Tularosa Basin](tularosa-basin/cutting-board-v2) (painted and engraved)
+- [Holliday, Missouri](holliday-missouri/cutting-board-v2)
+- [Kailua-Kona](kailua-kona/cutting-board-v2)
+- [Fit guide](cutting-board-fit-guide-v2/cutting-board-v2-fit-guide.svg): board edge, border, groove and art limit, for checking the fit on paper or cardboard. Do not burn it on the board.
+
+| Board dimension used in v2 | Size | Source |
+|---|---|---|
+| Board | 13.97 x 19.47 in (354.8 x 494.5 mm) | measured, 1/32 in shy each way |
+| Flat rim | 0.500 in (12.7 mm) | measured |
+| Groove width | 0.360 in (9.1 mm) | measured |
+| Board corner radius | about 0.69 in (17.5 mm) | estimated from a photo |
+| Groove outside corner radius | about 0.36 in (9.1 mm) | estimated from a photo |
+| Groove inside corner | nearly square | estimated from a photo |
+
+The border stays 1.8 mm away from the board edge and the groove.
+
+Version 1 had the border inside the groove and a groove size guessed from a photo: [Tularosa Basin](tularosa-basin/cutting-board), [Holliday](holliday-missouri/cutting-board), [Kailua-Kona](kailua-kona/cutting-board), [fit guide](cutting-board-fit-guide).
 
 ## Files
 
