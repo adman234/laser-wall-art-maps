@@ -12,11 +12,11 @@ Three laser-engraved wall art maps, each 18 x 24 in, plus versions for a bamboo 
 
 For the Mainstays bamboo cutting board, 14 x 19.5 in.
 
-**Newest: v3** (below), which engraves faster. It has the same art and sizes as v2, with the border on the flat rim outside the groove and the map inside it.
+**Newest: v4** (below), which engraves fastest. It has the same art and sizes as v2, with the border on the flat rim outside the groove and the map inside it.
 
-- [Tularosa Basin](tularosa-basin/cutting-board-v2) (painted and engraved)
-- [Holliday, Missouri](holliday-missouri/cutting-board-v2)
-- [Kailua-Kona](kailua-kona/cutting-board-v2)
+- [Tularosa Basin](tularosa-basin/cutting-board-v4) (painted and engraved)
+- [Holliday, Missouri](holliday-missouri/cutting-board-v4)
+- [Kailua-Kona](kailua-kona/cutting-board-v4)
 - [Fit guide](cutting-board-fit-guide-v2/cutting-board-v2-fit-guide.svg): board edge, border, groove and art limit, for checking the fit on paper or cardboard. Do not burn it on the board.
 
 | Board dimension used in v2 | Size | Source |
@@ -29,6 +29,16 @@ For the Mainstays bamboo cutting board, 14 x 19.5 in.
 | Groove inside corner | nearly square | estimated from a photo |
 
 The border stays 1.8 mm away from the board edge and the groove.
+
+### Version 4: line frame and dividers
+
+Same as version 3, but the frame around the map is a dark line and the dividers between the pictures are medium lines, instead of filled strips. For engraving in landscape (rotate the file 90 degrees).
+
+- [Tularosa Basin](tularosa-basin/cutting-board-v4) (painted and engraved)
+- [Holliday, Missouri](holliday-missouri/cutting-board-v4)
+- [Kailua-Kona](kailua-kona/cutting-board-v4)
+
+Two extra colors get the same settings as medium fill (`#FF8000`): `#FF0000` (border, top end of the map) and `#D0D000` (border, bottom end of the map).
 
 ### Version 3: faster border
 
